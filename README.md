@@ -24,6 +24,13 @@
 | LaunchDaemon | `/Library/LaunchDaemons/com.wangchingkai.jupyterlab.plist` |
 | Log | `/Library/Logs/jupyterlab/server.log` |
 
+## 安裝前要改的設定
+
+`setup.sh` 開頭的兩個值是範例，請換成自己的：
+
+- `ALLOWED_LOGINS`：你的 Tailscale 登入帳號
+- `PUBLIC_ORIGIN`：這台 Mac 的 tailnet 網址
+
 ## 常用指令
 
 ```bash
